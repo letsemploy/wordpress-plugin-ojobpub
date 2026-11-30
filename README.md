@@ -29,7 +29,7 @@ make validate-all  # switches through all sources and validates the served feed 
 ## Release
 
 1. Raise the version in `ojobpub.php` (header and `OJOBPUB_VERSION`) and in `readme.txt` (`Stable tag`), then add a changelog entry.
-2. Run `make pot` if translatable strings changed.
+2. If translatable strings changed, run `make pot`, then `make l10n` (merges them into `languages/*.po`), translate the new entries, and run `make l10n` again to compile them.
 3. Run `make zip`. It builds `dist/ojobpub-<version>.zip` and leaves out everything listed in `.distignore`.
 
 On GitHub, pushing a tag `v<version>` (e.g. `git tag v0.2.1 && git push origin v0.2.1`) runs [.github/workflows/release.yml](.github/workflows/release.yml):

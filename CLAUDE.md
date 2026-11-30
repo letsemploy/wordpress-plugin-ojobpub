@@ -20,6 +20,7 @@ make phpcs              # WordPress Coding Standards + PHPCompatibility (PHP 7.4
 make plugin-check       # wordpress.org Plugin Check against the running instance
 make validate-all       # switch through every source, validate the served feed with check-jsonschema
 make pot                # regenerate languages/ojobpub.pot
+make l10n               # merge the POT into languages/*.po, compile .mo + .l10n.php (bundled fallback; wordpress.org language packs win)
 make zip                # dist/ojobpub-<version>.zip, honouring .distignore
 ```
 

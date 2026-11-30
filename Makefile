@@ -9,7 +9,7 @@ SCHEMA    ?= ../schema/v1/ojobpub.json
 WP       = $(COMPOSE) run --rm --no-deps -T cli wp
 PHP_RUN  = $(CONTAINER) run --rm -v $(CURDIR):/app:Z -w /app docker.io/library/composer:2
 
-.PHONY: help up down reset setup seed wp composer test phpcs plugin-check validate validate-all feed pot zip
+.PHONY: help up down reset setup seed wp composer test phpcs plugin-check validate validate-all feed pot l10n zip
 
 help:
 	@echo "make up            start WordPress on $(URL)"
@@ -24,6 +24,7 @@ help:
 	@echo "make validate      validate the local feed against the oJobPub schema"
 	@echo "make validate-all  validate the feed of every source (native, wp-job-manager, job-postings)"
 	@echo "make pot           regenerate languages/ojobpub.pot"
+	@echo "make l10n          merge the POT into languages/*.po and compile .mo and .l10n.php"
 	@echo "make zip           build dist/ojobpub-$(VERSION).zip"
 
 up:
@@ -90,6 +91,12 @@ validate-all:
 pot:
 	@mkdir -p languages
 	$(COMPOSE) run --rm --no-deps -T cli sh -c "wp i18n make-pot wp-content/plugins/ojobpub /tmp/ojobpub.pot --slug=ojobpub --domain=ojobpub --exclude=vendor,tests,dist,bin >&2 && cat /tmp/ojobpub.pot" > languages/ojobpub.pot
+
+# The plugin is mounted read-only in the container, so the results come back as a tar stream.
+l10n:
+	$(COMPOSE) run --rm --no-deps -T cli sh -c "cp -r wp-content/plugins/ojobpub/languages /tmp/l10n && cd /tmp/l10n \
+		&& wp i18n update-po ojobpub.pot >&2 && wp i18n make-mo . >&2 && wp i18n make-php . >&2 \
+		&& tar -cf - *.po *.mo *.l10n.php" | tar -C languages -xf -
 
 zip:
 	@rm -rf dist/ojobpub dist/ojobpub-$(VERSION).zip

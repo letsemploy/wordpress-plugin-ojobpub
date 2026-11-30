@@ -1,0 +1,502 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: oJobPub 0.2.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ojobpub\n"
+"Last-Translator: oJobPub contributors\n"
+"Language-Team: Dutch\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T23:33:40+00:00\n"
+"PO-Revision-Date: 2026-12-01 00:00+0000\n"
+"Language: nl_NL\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ojobpub\n"
+
+#. Plugin Name of the plugin
+#: ojobpub.php
+#: includes/Admin.php:35
+#: includes/Admin.php:244
+msgid "oJobPub"
+msgstr "oJobPub"
+
+#. Plugin URI of the plugin
+#: ojobpub.php
+msgid "https://docs.letsemploy.org"
+msgstr "https://docs.letsemploy.org"
+
+#. Description of the plugin
+#: ojobpub.php
+msgid "Publishes your job openings as an open oJobPub feed at /.well-known/ojobpub.json, so job boards and search engines can find them without an API key."
+msgstr "Publiceert je vacatures als open oJobPub-feed op /.well-known/ojobpub.json, zodat vacaturesites en zoekmachines ze zonder API-sleutel kunnen vinden."
+
+#. Author of the plugin
+#: ojobpub.php
+msgid "oJobPub contributors"
+msgstr "oJobPub-bijdragers"
+
+#: includes/Admin.php:45
+msgid "Settings"
+msgstr "Instellingen"
+
+#: includes/Admin.php:63
+msgid "Employer"
+msgstr "Werkgever"
+
+#: includes/Admin.php:64
+msgid "Name"
+msgstr "Naam"
+
+#: includes/Admin.php:65
+msgid "Headquarters city"
+msgstr "Plaats hoofdkantoor"
+
+#: includes/Admin.php:66
+msgid "Headquarters country"
+msgstr "Land hoofdkantoor"
+
+#: includes/Admin.php:67
+msgid "Industry"
+msgstr "Branche"
+
+#: includes/Admin.php:67
+msgid "e.g. Software, Healthcare"
+msgstr "bijv. software, zorg"
+
+#: includes/Admin.php:68
+msgid "Website"
+msgstr "Website"
+
+#: includes/Admin.php:70
+#: includes/PostType.php:62
+#: includes/PostType.php:67
+msgid "Jobs"
+msgstr "Vacatures"
+
+#: includes/Admin.php:71
+msgid "Data source"
+msgstr "Gegevensbron"
+
+#: includes/Admin.php:72
+msgid "Default language"
+msgstr "Standaardtaal"
+
+#: includes/Admin.php:73
+msgid "Default country"
+msgstr "Standaardland"
+
+#: includes/Admin.php:74
+msgid "Default job type"
+msgstr "Standaard soort dienstverband"
+
+#: includes/Admin.php:76
+msgid "Delivery"
+msgstr "Publicatie"
+
+#: includes/Admin.php:79
+#: includes/Admin.php:277
+msgid "Static file"
+msgstr "Statisch bestand"
+
+#: includes/Admin.php:85
+msgid "Also write the feed as a file to /.well-known/ojobpub.json (for hosts that do not pass /.well-known/ to WordPress)."
+msgstr "De feed ook als bestand naar /.well-known/ojobpub.json schrijven (voor hosts die /.well-known/ niet aan WordPress doorgeven)."
+
+#: includes/Admin.php:90
+msgid "Google for Jobs"
+msgstr "Google for Jobs"
+
+#: includes/Admin.php:96
+msgid "Add schema.org JobPosting data to job pages managed by this plugin."
+msgstr "schema.org JobPosting-gegevens toevoegen aan vacaturepagina's die door deze plugin worden beheerd."
+
+#: includes/Admin.php:130
+msgid "Published in the feed as the employer of all jobs."
+msgstr "Wordt in de feed gepubliceerd als werkgever van alle vacatures."
+
+#: includes/Admin.php:163
+msgid "ISO 3166-1 alpha-2, e.g. CH, DE, AT"
+msgstr "ISO 3166-1 alpha-2, bijv. CH, DE, AT"
+
+#: includes/Admin.php:165
+msgid "ISO 639-1, e.g. de, fr, en"
+msgstr "ISO 639-1, bijv. de, fr, en"
+
+#: includes/Admin.php:167
+msgid "Empty uses the value shown in grey."
+msgstr "Leeg gebruikt de grijs weergegeven waarde."
+
+#. translators: %s: source name
+#: includes/Admin.php:181
+#, php-format
+msgid "%s (not active)"
+msgstr "%s (niet actief)"
+
+#: includes/Admin.php:186
+msgid "Where the jobs come from. Use an existing job plugin if your openings are already managed there."
+msgstr "Waar de vacatures vandaan komen. Gebruik een bestaande vacatureplugin als je vacatures daar al worden beheerd."
+
+#: includes/Admin.php:199
+msgid "Used when a job does not state its type."
+msgstr "Wordt gebruikt als bij een vacature geen soort dienstverband is opgegeven."
+
+#: includes/Admin.php:222
+msgid "Sorry, you are not allowed to do that."
+msgstr "Sorry, je hebt geen toestemming om dat te doen."
+
+#: includes/Admin.php:245
+msgid "Publishes your job openings as an open, machine-readable feed at your own domain, so job boards and search engines can pick them up without an API key."
+msgstr "Publiceert je vacatures als open, machineleesbare feed op je eigen domein, zodat vacaturesites en zoekmachines ze zonder API-sleutel kunnen oppikken."
+
+#: includes/Admin.php:247
+msgid "Status"
+msgstr "Status"
+
+#: includes/Admin.php:250
+msgid "Feed URL"
+msgstr "Feed-URL"
+
+#: includes/Admin.php:254
+msgid "open"
+msgstr "openen"
+
+#: includes/Admin.php:259
+msgid "Jobs in feed"
+msgstr "Vacatures in feed"
+
+#: includes/Admin.php:263
+msgid "No feed: the employer name is missing."
+msgstr "Geen feed: de naam van de werkgever ontbreekt."
+
+#. translators: %d: number of skipped jobs
+#: includes/Admin.php:268
+#, php-format
+msgid "%d job skipped because of missing data (run the check for details)."
+msgid_plural "%d jobs skipped because of missing data (run the check for details)."
+msgstr[0] "%d vacature overgeslagen wegens ontbrekende gegevens (voer de controle uit voor details)."
+msgstr[1] "%d vacatures overgeslagen wegens ontbrekende gegevens (voer de controle uit voor details)."
+
+#: includes/Admin.php:286
+msgid "Check feed"
+msgstr "Feed controleren"
+
+#: includes/Admin.php:304
+msgid "Get found"
+msgstr "Gevonden worden"
+
+#. translators: 1: apex domain, 2: link to SourceTracker
+#: includes/Admin.php:309
+#, php-format
+msgid "Register %1$s once with %2$s. It checks the feed daily and passes it on to job boards and other consumers."
+msgstr "Registreer %1$s eenmalig bij %2$s. Die controleert de feed dagelijks en geeft hem door aan vacaturesites en andere afnemers."
+
+#: includes/Labels.php:24
+msgid "Permanent"
+msgstr "Vast"
+
+#: includes/Labels.php:25
+msgid "Contract"
+msgstr "Contractbasis"
+
+#: includes/Labels.php:26
+msgid "Temporary"
+msgstr "Tijdelijk"
+
+#: includes/Labels.php:27
+msgid "Freelance"
+msgstr "Freelance"
+
+#: includes/Labels.php:28
+msgid "Internship"
+msgstr "Stage"
+
+#: includes/Labels.php:29
+msgid "Apprenticeship"
+msgstr "Leerbaan (BBL)"
+
+#: includes/Labels.php:30
+msgid "Volunteer"
+msgstr "Vrijwilligerswerk"
+
+#: includes/Labels.php:41
+msgid "On-site"
+msgstr "Op locatie"
+
+#: includes/Labels.php:42
+msgid "Hybrid"
+msgstr "Hybride"
+
+#: includes/Labels.php:43
+msgid "Remote"
+msgstr "Op afstand"
+
+#: includes/Labels.php:54
+msgid "Junior"
+msgstr "Junior"
+
+#: includes/Labels.php:55
+msgid "Mid-level"
+msgstr "Medior"
+
+#: includes/Labels.php:56
+msgid "Senior"
+msgstr "Senior"
+
+#: includes/Labels.php:57
+msgid "Lead"
+msgstr "Lead"
+
+#: includes/Labels.php:58
+msgid "Manager"
+msgstr "Manager"
+
+#: includes/Labels.php:59
+msgid "Director"
+msgstr "Directeur"
+
+#: includes/Labels.php:60
+msgid "Executive"
+msgstr "Topmanagement"
+
+#: includes/Labels.php:71
+msgid "per hour"
+msgstr "per uur"
+
+#: includes/Labels.php:72
+msgid "per day"
+msgstr "per dag"
+
+#: includes/Labels.php:73
+msgid "per week"
+msgstr "per week"
+
+#: includes/Labels.php:74
+msgid "per month"
+msgstr "per maand"
+
+#: includes/Labels.php:75
+msgid "per year"
+msgstr "per jaar"
+
+#: includes/PostType.php:63
+msgid "Job"
+msgstr "Vacature"
+
+#: includes/PostType.php:64
+msgid "Add New Job"
+msgstr "Nieuwe vacature toevoegen"
+
+#: includes/PostType.php:65
+msgid "Edit Job"
+msgstr "Vacature bewerken"
+
+#: includes/PostType.php:66
+msgid "All Jobs"
+msgstr "Alle vacatures"
+
+#: includes/PostType.php:93
+msgid "Job Categories"
+msgstr "Vacaturecategorieën"
+
+#: includes/PostType.php:94
+msgid "Job Category"
+msgstr "Vacaturecategorie"
+
+#: includes/PostType.php:108
+msgid "Job Tags"
+msgstr "Vacaturetags"
+
+#: includes/PostType.php:109
+msgid "Job Tag"
+msgstr "Vacaturetag"
+
+#: includes/PostType.php:111
+msgid "Skills and technologies. Max. 16 per job, each up to 28 characters."
+msgstr "Vaardigheden en technologieën. Max. 16 per vacature, elk max. 28 tekens."
+
+#: includes/PostType.php:243
+msgid "oJobPub details"
+msgstr "oJobPub-gegevens"
+
+#: includes/PostType.php:277
+msgid "The job text above stays on this page. The feed only carries this summary plus a link here. The excerpt (or the beginning of the text) is used as the short description, max. 1000 characters."
+msgstr "De vacaturetekst hierboven blijft op deze pagina. De feed bevat alleen deze samenvatting plus een link hiernaartoe. Het samenvatting-veld (of het begin van de tekst) wordt gebruikt als korte beschrijving, max. 1000 tekens."
+
+#: includes/PostType.php:281
+msgid "Job type"
+msgstr "Soort dienstverband"
+
+#: includes/PostType.php:285
+msgid "Locations"
+msgstr "Locaties"
+
+#: includes/PostType.php:288
+msgid "One per line: \"City, CC\" with a two-letter country code. Empty uses the default country from the settings."
+msgstr "Eén per regel: \"Plaats, CC\" met een landcode van twee letters. Leeg gebruikt het standaardland uit de instellingen."
+
+#: includes/PostType.php:292
+msgid "Work type"
+msgstr "Werkplek"
+
+#: includes/PostType.php:296
+msgid "Experience level"
+msgstr "Ervaringsniveau"
+
+#: includes/PostType.php:300
+msgid "Workload (%)"
+msgstr "Werktijdfactor (%)"
+
+#: includes/PostType.php:302
+msgid "Minimum workload"
+msgstr "Minimale werktijdfactor"
+
+#: includes/PostType.php:303
+msgid "Maximum workload"
+msgstr "Maximale werktijdfactor"
+
+#: includes/PostType.php:307
+msgid "Salary"
+msgstr "Salaris"
+
+#: includes/PostType.php:309
+msgid "Minimum salary"
+msgstr "Minimumsalaris"
+
+#: includes/PostType.php:310
+msgid "Maximum salary"
+msgstr "Maximumsalaris"
+
+#: includes/PostType.php:311
+msgid "Currency (ISO 4217)"
+msgstr "Valuta (ISO 4217)"
+
+#: includes/PostType.php:312
+msgid "per …"
+msgstr "per …"
+
+#: includes/PostType.php:316
+msgid "Apply before"
+msgstr "Solliciteren vóór"
+
+#: includes/PostType.php:319
+msgid "After this date the job is removed from the feed automatically."
+msgstr "Na deze datum wordt de vacature automatisch uit de feed verwijderd."
+
+#: includes/PostType.php:323
+msgid "Start / end date"
+msgstr "Start- / einddatum"
+
+#: includes/PostType.php:325
+msgid "Start date"
+msgstr "Startdatum"
+
+#: includes/PostType.php:326
+msgid "End date (fixed-term positions)"
+msgstr "Einddatum (functies voor bepaalde tijd)"
+
+#: includes/PostType.php:330
+msgid "Language of the posting"
+msgstr "Taal van de vacature"
+
+#: includes/PostType.php:334
+msgid "Reference ID"
+msgstr "Referentienummer"
+
+#: includes/Self_Test.php:36
+msgid "The employer name is empty, so no feed can be generated."
+msgstr "De naam van de werkgever is leeg, dus er kan geen feed worden gegenereerd."
+
+#. translators: %d: number of jobs
+#: includes/Self_Test.php:40
+#, php-format
+msgid "WordPress generates a valid feed with %d job."
+msgid_plural "WordPress generates a valid feed with %d jobs."
+msgstr[0] "WordPress genereert een geldige feed met %d vacature."
+msgstr[1] "WordPress genereert een geldige feed met %d vacatures."
+
+#. translators: 1: job reference (post ID), 2: list of problems
+#: includes/Self_Test.php:46
+#, php-format
+msgid "Job %1$s is not published in the feed: %2$s"
+msgstr "Vacature %1$s wordt niet in de feed gepubliceerd: %2$s"
+
+#: includes/Self_Test.php:51
+msgid "WordPress is installed in a sub-directory. The feed must be answered at the domain root; configure a redirect in the web server or enable the static file option."
+msgstr "WordPress is in een submap geïnstalleerd. De feed moet vanaf de root van het domein bereikbaar zijn; stel een doorverwijzing in op de webserver of schakel de optie voor een statisch bestand in."
+
+#. translators: 1: URL, 2: error message
+#: includes/Self_Test.php:70
+#, php-format
+msgid "The server could not fetch %1$s itself (%2$s). Many hosts block such loopback requests; please check the URL from outside, e.g. with curl."
+msgstr "De server kon %1$s niet zelf ophalen (%2$s). Veel hosts blokkeren zulke loopback-verzoeken; controleer de URL van buitenaf, bijv. met curl."
+
+#. translators: 1: URL, 2: HTTP status code
+#: includes/Self_Test.php:78
+#, php-format
+msgid "%1$s answered with HTTP %2$d instead of 200."
+msgstr "%1$s antwoordde met HTTP %2$d in plaats van 200."
+
+#. translators: 1: URL, 2: final URL
+#: includes/Self_Test.php:88
+#, php-format
+msgid "%1$s redirects to %2$s."
+msgstr "%1$s verwijst door naar %2$s."
+
+#. translators: %s: content type
+#: includes/Self_Test.php:94
+#, php-format
+msgid "Content-Type is \"%s\"; application/json is recommended."
+msgstr "Content-Type is \"%s\"; application/json wordt aanbevolen."
+
+#: includes/Self_Test.php:99
+msgid "The response is not an oJobPub document. Is a redirect pointing to a page instead of the feed?"
+msgstr "Het antwoord is geen oJobPub-document. Verwijst een doorverwijzing naar een pagina in plaats van naar de feed?"
+
+#. translators: %s: URL
+#: includes/Self_Test.php:106
+#, php-format
+msgid "%s delivers the current feed."
+msgstr "%s levert de actuele feed."
+
+#: includes/Self_Test.php:108
+msgid "The public feed differs from the current one (older lastUpdated). A page cache, CDN or an outdated static file may be serving a stale copy."
+msgstr "De openbare feed wijkt af van de actuele (oudere lastUpdated). Mogelijk levert een paginacache, CDN of verouderd statisch bestand een oude kopie."
+
+#: includes/Self_Test.php:110
+msgid "The public feed differs from the one WordPress generates. Another file or rule may be answering this URL."
+msgstr "De openbare feed wijkt af van de feed die WordPress genereert. Mogelijk beantwoordt een ander bestand of een andere regel deze URL."
+
+#: includes/Sources/Job_Postings_Source.php:51
+msgid "Job Postings"
+msgstr "Job Postings"
+
+#: includes/Sources/Native_Source.php:30
+msgid "Jobs managed by this plugin"
+msgstr "Vacatures die door deze plugin worden beheerd"
+
+#: includes/Sources/WP_Job_Manager_Source.php:41
+msgid "WP Job Manager"
+msgstr "WP Job Manager"
+
+#: includes/Static_File.php:94
+msgid "No direct filesystem access; the static file cannot be written."
+msgstr "Geen directe toegang tot het bestandssysteem; het statische bestand kan niet worden geschreven."
+
+#. translators: %s: directory path
+#: includes/Static_File.php:100
+#, php-format
+msgid "Could not create %s."
+msgstr "Kon %s niet aanmaken."
+
+#. translators: %s: file path
+#: includes/Static_File.php:107
+#, php-format
+msgid "%s exists and was not written by this plugin; it was left untouched."
+msgstr "%s bestaat al en is niet door deze plugin geschreven; het is ongewijzigd gelaten."
+
+#. translators: %s: file path
+#: includes/Static_File.php:112
+#, php-format
+msgid "Could not write %s."
+msgstr "Kon %s niet schrijven."
