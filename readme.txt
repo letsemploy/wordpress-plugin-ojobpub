@@ -4,7 +4,7 @@ Tags: jobs, careers, job board, recruiting, open data
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.1
+Stable tag: 0.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -73,6 +73,10 @@ Every job needs a title, language, publication date, job type, at least one loca
 No. The feed carries a plain-text summary of up to 1000 characters (the excerpt, or the beginning of the text) and links to your page.
 
 == Changelog ==
+
+= 0.3.0 =
+* New: translations for German (de_DE, de_DE_formal, de_CH, de_AT), French, Italian, Dutch, Polish and Spanish ship with the plugin. WordPress.org language packs take precedence where they exist.
+* Tested with WordPress 7.2.
 
 = 0.2.1 =
 * Fixed: Job Postings offers saved without a deadline were treated as expired.

@@ -3,7 +3,7 @@
  * Plugin Name:       oJobPub
  * Plugin URI:        https://docs.letsemploy.org
  * Description:       Publishes your job openings as an open oJobPub feed at /.well-known/ojobpub.json, so job boards and search engines can find them without an API key.
- * Version:           0.2.1
+ * Version:           0.3.0
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            oJobPub contributors
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'OJOBPUB_VERSION', '0.2.1' );
+define( 'OJOBPUB_VERSION', '0.3.0' );
 define( 'OJOBPUB_FILE', __FILE__ );
 define( 'OJOBPUB_DIR', plugin_dir_path( __FILE__ ) );
 
