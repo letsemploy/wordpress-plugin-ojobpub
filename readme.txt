@@ -2,7 +2,7 @@
 Contributors: letsemploy
 Tags: jobs, careers, job board, recruiting, open data
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 0.2.1
 License: GPLv2 or later
