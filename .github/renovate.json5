@@ -1,0 +1,23 @@
+// Renovate, through the GitHub app. Weekly update PRs for the workflow actions
+// and the Composer dev tooling; the plugin itself has no runtime dependencies.
+// Nothing is auto-merged: pull requests get no CI here, and every merge to main
+// deploys to wordpress.org SVN trunk.
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+  extends: ['config:recommended'],
+  dependencyDashboard: false,
+  timezone: 'Europe/Zurich',
+  schedule: ['before 6am on monday'],
+  // Bump composer.json only when the new version is outside its range; otherwise just the lock file.
+  rangeStrategy: 'update-lockfile',
+  packageRules: [
+    {
+      matchManagers: ['github-actions'],
+      groupName: 'GitHub Actions',
+    },
+    {
+      matchManagers: ['composer'],
+      groupName: 'dev tooling',
+    },
+  ],
+}

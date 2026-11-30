@@ -61,4 +61,4 @@ Pushing tag `vX.Y.Z` runs `.github/workflows/release.yml`, which does the follow
 5. Creates a GitHub release with the ZIP attached.
 6. Commits the ZIP contents to wordpress.org SVN `trunk/` and copies them to `tags/X.Y.Z/` (separate job `wordpress-org`).
 
-Any failure means no release. Every push to `main` also syncs SVN `trunk/` (and `.wordpress-org/` to `assets/`) via `.github/workflows/wordpress-org.yml`. Both use `bin/svn-deploy.sh` with the secret `SVN_PASSWORD` (user `letsemploy`). Dependabot updates GitHub Actions and Composer dev dependencies weekly.
+Any failure means no release. Every push to `main` also syncs SVN `trunk/` (and `.wordpress-org/` to `assets/`) via `.github/workflows/wordpress-org.yml`. Both use `bin/svn-deploy.sh` with the secret `SVN_PASSWORD` (user `letsemploy`). Renovate (GitHub app, config `.github/renovate.json5`) opens weekly PRs for GitHub Actions and Composer dev dependencies.
